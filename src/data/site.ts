@@ -63,6 +63,14 @@ export const site = {
   // Projects wheel, in display order. Images live in /public/projects.
   projects: [
     {
+      name: "TraceLedger",
+      image: asset("/projects/traceledger.webp"),
+      repo: "https://github.com/ACV07/TraceLedger",
+      description:
+        "A Python digital forensics toolkit that runs core investigation steps like hashing, file signature checks, metadata, file carving, steganography detection, browser and log analysis, timelines and reports. It works from a CLI and a Flask dashboard, and every case is protected by a password and a hash-chained audit log that makes tampering detectable.",
+      tags: ["Python", "Flask", "SQLite", "pytest"],
+    },
+    {
       name: "Brute Force Attack Detector",
       image: asset("/projects/brute-force-attack-detector.webp"),
       repo: "https://github.com/ACV07/Brute-Force-Attack-Detector",
